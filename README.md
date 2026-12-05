@@ -11,6 +11,8 @@ MAX — российский мессенджер с официальным **Bo
 
 **Легенда:** ⭐ — звёзды GitHub на момент составления · 🏛️ — официальный · 🤖 — AI/агенты · 🔧 — инструменты · 📦 — пакет/библиотека · ⚠️ — архив/не поддерживается
 
+_Актуально на 05.12.2026. Звёзды — снимок на эту дату._
+
 ---
 
 ## 📑 Содержание
@@ -47,7 +49,7 @@ MAX — российский мессенджер с официальным **Bo
 ### TypeScript / JavaScript
 - ⭐ 138 [max-messenger/max-bot-api-client-ts](https://github.com/max-messenger/max-bot-api-client-ts) — официальный клиент. 🏛️
 - ⭐ 3 [xTCry/max-io](https://github.com/xTCry/max-io) — типизированный фреймворк: контекст, middleware, polling, webhooks, клавиатуры, сессии, сцены, i18n.
-- ⭐ 3 [RuslanStrogov/max-openclaw](https://github.com/RuslanStrogov/max-openclaw) — канал-плагин MAX для OpenClaw. 🤖
+- ⭐ 4 [RuslanStrogov/max-openclaw](https://github.com/RuslanStrogov/max-openclaw) — канал-плагин MAX для OpenClaw (TypeScript, npm-пакет `@ruslanstrogov/max-openclaw`). 🤖
 
 ### Python
 - ⭐ 282 [MaxApiTeam/PyMax](https://github.com/MaxApiTeam/PyMax) — асинхронный враппер внутреннего API MAX Manager (userbot).
@@ -55,8 +57,8 @@ MAX — российский мессенджер с официальным **Bo
 - ⭐ 72 [max-messenger/max-botapi-python](https://github.com/max-messenger/max-botapi-python) — официальная библиотека. 🏛️
 - ⭐ 61 [K1rL3s/maxo](https://github.com/K1rL3s/maxo) — асинхронный Python-фреймворк.
 - ⭐ 42 [dpnspn/aiomax](https://github.com/dpnspn/aiomax) — асинхронный фреймворк. ⚠️ архив
-- ⭐ 7 [RuslanStrogov/max-hermes](https://github.com/RuslanStrogov/max-hermes) — Python-мост MAX ↔ Hermes Agent (webhook, long polling, Docker, systemd). 🤖
-- ⭐ 6 [RuslanStrogov/max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) — нативный плагин MAX для Hermes Agent. 🤖
+- ⭐ 8 [RuslanStrogov/max-hermes](https://github.com/RuslanStrogov/max-hermes) — Python-мост MAX ↔ Hermes Agent (webhook, long polling, Docker, systemd). 🤖
+- ⭐ 9 [RuslanStrogov/max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) — нативный плагин MAX для Hermes Agent: стикеры, кнопки, медиа, cron-доставка. 🤖
 
 ### Go
 - ⭐ 236 [maxigo-web/maxigo-bot](https://github.com/maxigo-web/maxigo-bot) — фреймворк: router, middleware, context.
@@ -109,14 +111,14 @@ MAX — российский мессенджер с официальным **Bo
 ## 🤖 AI-агенты, мосты и MCP
 
 ### Hermes Agent
-- ⭐ 7 [RuslanStrogov/max-hermes](https://github.com/RuslanStrogov/max-hermes) — Python-мост между MAX Bot API и Hermes Agent. Webhook-сервер, long polling, Docker, systemd. Готовый `Dockerfile` и деплой на сервер.
-- ⭐ 6 [RuslanStrogov/max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) — **нативный плагин** для Hermes Agent: webhook, команды, inline-клавиатуры, markdown, изображения. Публикуется как Docker-образ `ghcr.io/ruslanstrogov/max-hermes-plugin`.
+- ⭐ 8 [RuslanStrogov/max-hermes](https://github.com/RuslanStrogov/max-hermes) — Python-мост между MAX Bot API и Hermes Agent. Webhook-сервер, long polling, Docker, systemd, вложения и upload API, редактирование/удаление сообщений, группа и каналы. Готовый `Dockerfile` и деплой на сервер.
+- ⭐ 9 [RuslanStrogov/max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) — **нативный плагин** для Hermes Agent: webhook, команды, inline-клавиатуры, markdown, изображения и документы, нативные стикеры, доставка cron-уведомлений. Публикуется как Docker-образ `ghcr.io/ruslanstrogov/max-hermes-plugin`.
 
 ### OpenClaw
 - ⭐ 12 [alexeyavdey/openclaw-max-messenger](https://github.com/alexeyavdey/openclaw-max-messenger) — канал-плагин MAX для OpenClaw.
 - [MissiaL/openclaw-max-plus](https://github.com/MissiaL/openclaw-max-plus) — канал-плагин MAX для OpenClaw (long polling).
 - [developerjeremylive/openclaw-max-bridge-etheroi](https://github.com/developerjeremylive/openclaw-max-bridge-etheroi) — мост OpenClaw ↔ MAX.
-- ⭐ 3 [RuslanStrogov/max-openclaw](https://github.com/RuslanStrogov/max-openclaw) — нативный TypeScript-плагин канала MAX для OpenClaw с CI/CD.
+- ⭐ 4 [RuslanStrogov/max-openclaw](https://github.com/RuslanStrogov/max-openclaw) — нативный TypeScript-плагин канала MAX для OpenClaw с CI/CD и публикацией npm-пакета.
 
 ### Прочие AI-интеграции
 - ⭐ 2 [sansmaster1982/clawbot-max-guide](https://github.com/sansmaster1982/clawbot-max-guide) — AI-секретарь: Bot API + User API + MCP.
